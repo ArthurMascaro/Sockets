@@ -1,0 +1,7 @@
+node_modules/
+dist/
+.DS_Store
+*.log
+
+# Roteiro interno da apresentacao: deve permanecer apenas local.
+APRESENTACAO.md
