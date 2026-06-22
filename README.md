@@ -9,6 +9,10 @@ Aplicação cliente-servidor de chat público desenvolvida em TypeScript e Node.
 - Fernando de Riggi
 - Raul Souza
 
+## Vídeo
+
+📽️ Acesse o vídeo da apresentação e demonstração do chat [aqui](https://youtu.be/kL6tziLCBfk?is=Bec4QBQvBXZ664NE).
+
 ## Objetivo
 
 O projeto demonstra os fundamentos da comunicação por sockets:
